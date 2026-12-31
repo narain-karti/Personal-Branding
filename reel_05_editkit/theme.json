@@ -1,0 +1,29 @@
+{
+  "style": "talking-head",
+  "mood": "tech-editorial",
+  "brand": "narain_karti",
+  "footage": {
+    "source": "speaker_v6_graded.mp4",
+    "light": "dark",
+    "temperature": "warm",
+    "busy": 44.7,
+    "dominant": ["#100e0c", "#221e16", "#241f17", "#382b20", "#14100d"],
+    "emptiest_regions": ["bottom-right", "bottom-center", "top-right"]
+  },
+  "css": {
+    "bg": "#0f1415",
+    "text": "#f5f2ea",
+    "ink": "#14120e",
+    "accent": "#54a7b0",
+    "cap-color": "#7ec5cd",
+    "accent-glow": "rgba(84,167,176,0.48)",
+    "second": "#d49642",
+    "neg": "#e05a3a",
+    "muted": "rgba(245,242,234,0.78)",
+    "display": "\"Inter Tight\", sans-serif",
+    "serif": "\"Instrument Serif\", serif",
+    "mono": "\"JetBrains Mono\", monospace",
+    "cap-lead": "58px",
+    "cap-key": "88px"
+  }
+}

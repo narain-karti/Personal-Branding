@@ -1,0 +1,217 @@
+[
+  {
+    "t": 0.22,
+    "cue": "hit",
+    "fx": "Hook badge decode"
+  },
+  {
+    "t": 1.82,
+    "cue": "pop",
+    "fx": "Chat msg 1: shoes"
+  },
+  {
+    "t": 3.54,
+    "cue": "click",
+    "fx": "Chat msg 2: friend reply"
+  },
+  {
+    "t": 4.65,
+    "cue": "whoosh",
+    "fx": "CamBox split: IG ad"
+  },
+  {
+    "t": 5.8,
+    "cue": "pop",
+    "fx": "AD IN FEED chip"
+  },
+  {
+    "t": 8.85,
+    "cue": "whoosh",
+    "fx": "CamFull myth bust"
+  },
+  {
+    "t": 10.56,
+    "cue": "pop",
+    "fx": "LISTENING hero word"
+  },
+  {
+    "t": 11.32,
+    "cue": "swipe",
+    "fx": "Strike across LISTENING"
+  },
+  {
+    "t": 11.68,
+    "cue": "click",
+    "fx": "Mic NOT recording X-chip"
+  },
+  {
+    "t": 13.65,
+    "cue": "hit",
+    "fx": "CF.decode PREDICTION"
+  },
+  {
+    "t": 16.66,
+    "cue": "click",
+    "fx": "Status strip Mic OFF"
+  },
+  {
+    "t": 19.08,
+    "cue": "shimmer",
+    "fx": "Progress bar -> Predict"
+  },
+  {
+    "t": 20.92,
+    "cue": "whoosh",
+    "fx": "PiP shrink + Dark Stage"
+  },
+  {
+    "t": 23.16,
+    "cue": "hit",
+    "fx": "CF.decode DIGITAL BEHAVIOR"
+  },
+  {
+    "t": 23.75,
+    "cue": "shimmer",
+    "fx": "CF.folder opens 4 papers"
+  },
+  {
+    "t": 25.55,
+    "cue": "whoosh",
+    "fx": "CamBox + dark monitor"
+  },
+  {
+    "t": 27.56,
+    "cue": "click",
+    "fx": "Tick: Searched"
+  },
+  {
+    "t": 30.42,
+    "cue": "click",
+    "fx": "Cursor click Add to Cart"
+  },
+  {
+    "t": 31.64,
+    "cue": "pop",
+    "fx": "Tick: Wish List"
+  },
+  {
+    "t": 33.05,
+    "cue": "whoosh",
+    "fx": "PiP + Data Pipeline"
+  },
+  {
+    "t": 33.84,
+    "cue": "pop",
+    "fx": "Node 1: Shoe Store"
+  },
+  {
+    "t": 36.5,
+    "cue": "swipe",
+    "fx": "Line draw -> Pixel Signal"
+  },
+  {
+    "t": 40.32,
+    "cue": "hit",
+    "fx": "Node 3: Meta Ads Auction"
+  },
+  {
+    "t": 42.85,
+    "cue": "whoosh",
+    "fx": "CamBox: IG Why This Ad"
+  },
+  {
+    "t": 44.14,
+    "cue": "pop",
+    "fx": "Meta Ads Network chip"
+  },
+  {
+    "t": 46.55,
+    "cue": "hit",
+    "fx": "Flash + Neural Console"
+  },
+  {
+    "t": 49.9,
+    "cue": "click",
+    "fx": "Neural synapses fire"
+  },
+  {
+    "t": 51.8,
+    "cue": "shimmer",
+    "fx": "CF.decode HIGH INTENT"
+  },
+  {
+    "t": 53.66,
+    "cue": "pop",
+    "fx": "Sneaker prediction lock"
+  },
+  {
+    "t": 54.28,
+    "cue": "whoosh",
+    "fx": "CamFull breath"
+  },
+  {
+    "t": 58.21,
+    "cue": "pop",
+    "fx": "COINCIDENCE word"
+  },
+  {
+    "t": 58.48,
+    "cue": "swipe",
+    "fx": "Strike COINCIDENCE"
+  },
+  {
+    "t": 59.26,
+    "cue": "whoosh",
+    "fx": "CamBox: IG Your Activity"
+  },
+  {
+    "t": 60.3,
+    "cue": "click",
+    "fx": "Activity proof chip"
+  },
+  {
+    "t": 63.15,
+    "cue": "whoosh",
+    "fx": "PiP + Apps -> Folder"
+  },
+  {
+    "t": 64.16,
+    "cue": "swipe",
+    "fx": "Signal beams into folder"
+  },
+  {
+    "t": 65.98,
+    "cue": "shimmer",
+    "fx": "Folder pulse complete"
+  },
+  {
+    "t": 67.16,
+    "cue": "whoosh",
+    "fx": "CamFull finale push"
+  },
+  {
+    "t": 69.24,
+    "cue": "pop",
+    "fx": "X-chip: Not the mic"
+  },
+  {
+    "t": 71.56,
+    "cue": "hit",
+    "fx": "Flash + The algorithm chip"
+  },
+  {
+    "t": 74.12,
+    "cue": "shimmer",
+    "fx": "Key glow on predict"
+  },
+  {
+    "t": 76.78,
+    "cue": "hit",
+    "fx": "End card @narain_karti"
+  },
+  {
+    "t": 77.48,
+    "cue": "click",
+    "fx": "Follow -> Following click"
+  }
+]

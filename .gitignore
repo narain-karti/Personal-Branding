@@ -1,0 +1,35 @@
+# Heavy video & raw media (kept locally, exceeds GitHub 100 MB limit)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.m4a
+*.ogg
+
+# Commercial / third-party audio libraries (copyrighted)
+04_Audio_Libraries/
+
+# Generated caches, renders & temp artifacts
+**/.hyperframes/
+**/__pycache__/
+*.pyc
+reel_04_project/scratch/*
+!reel_04_project/scratch/index_v11_pre_b5.html
+Edit-Kit/selftest_video.mp4
+Edit-Kit/selftest_report.txt
+
+# Local QA extracted jpg tiles (keep summary contact sheets only)
+reel_05_editkit/qa_v12/v12_*.jpg
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

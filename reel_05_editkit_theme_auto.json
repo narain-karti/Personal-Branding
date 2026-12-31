@@ -1,0 +1,36 @@
+{
+  "style": "talking-head",
+  "mood": "clean",
+  "footage": {
+    "light": "dark",
+    "temperature": "warm",
+    "busy": 44.7,
+    "dominant": [
+      "#100e0c",
+      "#221e16",
+      "#241f17",
+      "#382b20",
+      "#14100d"
+    ],
+    "emptiest_regions": [
+      "bottom-right",
+      "bottom-center",
+      "top-right"
+    ]
+  },
+  "css": {
+    "text": "#f5f2ea",
+    "accent": "#7b3ff2",
+    "cap-color": "#9565f4",
+    "accent-glow": "rgba(123,63,242,0.5)",
+    "neg": "#ff4a5a",
+    "display": "\"Inter Tight\", sans-serif",
+    "serif": "\"Instrument Serif\", serif"
+  },
+  "notes": [
+    "Dark/mid footage: bare text with glow reads well.",
+    "Put headlines in: bottom-right, bottom-center, top-right (least detail). Never over the face.",
+    "Clean background: bare text is fine.",
+    "Accent #7b3ff2 contrasts the frame's dominant colours; negatives (hope/waiting/weeks) in #ff4a5a."
+  ]
+}
