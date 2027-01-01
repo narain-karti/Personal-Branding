@@ -4,6 +4,7 @@ Reproducible Instagram Reels production code, motion-graphics compositions, bran
 
 ## What's Inside
 
+- **`.agents/skills/narain-reel/`** — Reusable one-command personal-branding skill (`SKILL.md`, `references/`, `scripts/narain_reel_cli.py`) capturing the full **V11.5 Marble & Copper** pipeline, `3:4` safe zones, 5 Lemo-Opuscar storyboards, Viewcci BGM/SFX `peak_time_s` table, and procedural stereo foley bank. Trigger with `/narain-reel <video-path>` (or *"Use `narain-reel` on `<video-path>`"*).
 - **`reel_05_editkit/`** — **V12 ("Dark Dossier × Creator Keynote")** built with Edit-Kit (`MotionKit` + `CreatorFX` + HyperFrames + GSAP).
   - `build_v12.py` — generates `index.html` and frame-accurate `cues.json` (43 copyright-free SFX cues, `0.0 ms` transient alignment).
   - `theme.json` — Marble & Copper brand tokens extracted from graded talking-head footage.
@@ -27,6 +28,9 @@ To save disk space while keeping both final reels reproducible, only the essenti
 ## Quick Commands
 
 ```bash
+# Inspect a raw clip or QA a finished reel via the narain-reel CLI
+python .agents/skills/narain-reel/scripts/narain_reel_cli.py --help
+
 # Rebuild V12 Edit-Kit HTML + cues.json
 python reel_05_editkit/build_v12.py
 
